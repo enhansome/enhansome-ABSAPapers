@@ -44,7 +44,7 @@
             "id": 203620157,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:10:53Z",
+            "last_commit": "2026-12-30T00:08:38Z",
             "open_issues": 70,
             "owner": "yangheng95",
             "repo": "PyABSA",
@@ -78,7 +78,7 @@
             "open_issues": 11,
             "owner": "HSLCY",
             "repo": "ABSA-BERT-pair",
-            "stars": 520,
+            "stars": 519,
             "topics": []
           },
           "first_seen": "2026-08-29T01:57:08.839Z"
@@ -242,7 +242,7 @@
             "open_issues": 13,
             "owner": "wxue004cs",
             "repo": "GCAE",
-            "stars": 135,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-29T01:57:08.839Z"
@@ -726,7 +726,7 @@
                     "open_issues": 5,
                     "owner": "NLPWM-WHU",
                     "repo": "RACL",
-                    "stars": 53,
+                    "stars": 52,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:57:08.839Z"
@@ -996,7 +996,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2019-02-09T09:11:55Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "uclnlp",
             "repo": "jack",
             "stars": 260,
@@ -1139,7 +1139,7 @@
             "open_issues": 0,
             "owner": "haiker2011",
             "repo": "awesome-nlp-sentiment-analysis",
-            "stars": 696,
+            "stars": 697,
             "topics": [
               "deep-learning",
               "emotion-analysis",
@@ -1236,7 +1236,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:22:32.618Z",
+    "last_updated": "2026-12-30T04:01:32.306Z",
     "original_repository_info": {
       "archived": false,
       "description": "Worth-reading papers and related awesome resources on aspect-based sentiment analysis (ABSA). 值得一读的方面级情感分析论文与相关资源集合",
